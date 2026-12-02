@@ -1,3 +1,12 @@
+> [!WARNING]
+> **This project is archived and no longer supported.**
+>
+> Shaiya Essentials is no longer maintained: it will receive no further updates, fixes or support, and **using it is strongly discouraged**.
+>
+> Please move to **[Shaiya GX](https://github.com/Spelunkern/Shaiya-GX)**, an open-source MMORPG client and server based on Shaiya 5 that replaces this project: https://github.com/Spelunkern/Shaiya-GX
+
+---
+
 # Shaiya Essentials
 
 ## Environment
